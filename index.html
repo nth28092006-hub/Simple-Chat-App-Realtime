@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Chat Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="user-list">
+            <h3>Đang Online</h3>
+            <ul id="users"></ul>
+        </aside>
+
+        <main class="chat-window">
+            <header>
+                <input type="text" id="search-input" placeholder="Tìm tin nhắn...">
+                <button onclick="searchMessages()">Tìm</button>
+            </header>
+            <div id="messages"></div>
+            <p id="typing-status"></p>
+
+            <div class="input-area">
+                <input type="text" id="msg-input" placeholder="Nhập nội dung...">
+                <button id="send-btn">Gửi</button>
+            </div>
+        </main>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
